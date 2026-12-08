@@ -1,4 +1,4 @@
-![Valentine Golden Ghanem: data science, epidemiology, policy](assets/banner.jpg)
+![Banner for Valentine Golden Ghanem, epidemiologist and medical laboratory scientist in Accra, Ghana: a gold-ringed Dwennimmen Adinkra seal beside his name and the motto "Evidence-led surveillance for equitable population health", over a strip of tiles for Leadership, Quality, Evidence, Health protection, Epidemiologist A (VvE) and MLS (CORU)](assets/adinkra-header.png)
 
 # Valentine Golden Ghanem
 
