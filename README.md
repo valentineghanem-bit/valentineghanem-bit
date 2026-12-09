@@ -2,9 +2,9 @@
 
 # Valentine Golden Ghanem
 
-Ghanaian epidemiologist and medical laboratory scientist in Accra. I'm Principal Biomedical Scientist at Cocoa Clinic, the health service of the Ghana Cocoa Board (COCOBOD), and I work on public-health research.
+Ghanaian Epidemiologist and Medical Laboratory Scientist based in Accra. As the Principal Biomedical Scientist at Cocoa Clinic—the health service of the Ghana Cocoa Board (COCOBOD) — he focuses on public health research and Biomedical Science.
 
-Most of what's here is district-level spatial epidemiology for Ghana: all 261 districts, mapped with local Moran's I and Getis-Ord Gi\*, then modelled with machine learning (random forests, gradient boosting, SHAP) to find where the burden sits and what drives it. Each repository has its code, an interactive dashboard and a poster.
+Most of the work here centres on district-level spatial epidemiology across all 261 districts of Ghana. I map disease patterns using Local Moran's I and Getis-Ord Gi*, then apply machine learning models (Random Forests, Gradient Boosting, and SHAP) to identify where the burden lies and uncover its key drivers. Each repository includes the source code, an interactive dashboard, and a research poster.
 
 **Start with:**
 
